@@ -1,6 +1,6 @@
 # Suhani Arya
 
-**Founder & CEO | AI Development | Game Development | Software Engineering**
+**Founder & CEO | AI Development | Game Development | Game Dev**
 
 I build software, experiment with AI, and work on products that solve real problems. My interests span artificial intelligence, game development, education technology, and human-computer interaction.
 
